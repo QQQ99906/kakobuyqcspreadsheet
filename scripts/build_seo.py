@@ -175,11 +175,11 @@ def kakobuy_url(source_url: str) -> str:
     if weidian or "weidian.com" in url.lower():
         if weidian:
             return (
-                "https://www.kakobuy.com/item/details?url="
+                "https://item2.kakobuy.com/item/details?url="
                 f"https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D{weidian.group(1)}"
                 f"&affcode={AFF}"
             )
-    return f"https://www.kakobuy.com/item/details?url={quote(url, safe='')}&affcode={AFF}"
+    return f"https://item2.kakobuy.com/item/details?url={quote(url, safe='')}&affcode={AFF}"
 
 
 def load_hunt() -> list[dict]:
@@ -234,8 +234,8 @@ def write_products(products: list[dict]) -> list[dict]:
             "slug": slug,
         })
     payload = {
-        "updated": "21 Sept 2026",
-        "countLabel": "4,000+",
+        "updated": "3 Dec 2026",
+        "countLabel": "7,100+",
         "count": len(slim),
         "products": slim,
     }

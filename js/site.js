@@ -519,9 +519,9 @@ SK.listing = (sourceUrl) => {
 SK.kakobuyUrl = (sourceUrl) => {
   const L = SK.listing(sourceUrl);
   if (L.channel === "weidian" && L.id) {
-    return `https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${L.id}&affcode=${SK.aff}`;
+    return `https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${L.id}&affcode=${SK.aff}`;
   }
-  return `https://www.kakobuy.com/item/details?url=${encodeURIComponent(L.url)}&affcode=${SK.aff}`;
+  return `https://item2.kakobuy.com/item/details?url=${encodeURIComponent(L.url)}&affcode=${SK.aff}`;
 };
 
 SK.slugify = (text) => String(text || "")
@@ -644,7 +644,7 @@ SK.mountChrome = (page) => {
           <a class="brand" href="${SK.homeHref()}">
             <span class="brand-copy"><strong><span>kakobuy</span> spreadsheet</strong></span>
           </a>
-          <p>Independently curated list of 4,000+ KakoBuy replica links.</p>
+          <p>Independently curated list of 7,100+ KakoBuy replica links.</p>
         </div>
         <div class="footer-col">
           <h3>Site</h3>
@@ -851,7 +851,7 @@ SK.mountFaqs = (list, target) => {
 
 SK.faqs = {
   en: [
-    { q: "What is the KakoBuy Spreadsheet?", a: "It is an independently maintained qualityreps list of 4,000+ Kakobuy replicas. Each entry links to a Taobao, Weidian or 1688 seller through KakoBuy's referral system and includes QC photos when available." },
+    { q: "What is the KakoBuy Spreadsheet?", a: "It is an independently maintained qualityreps list of 7,100+ Kakobuy replicas. Each entry links to a Taobao, Weidian or 1688 seller through KakoBuy's referral system and includes QC photos when available." },
     { q: "Is it free?", a: "Yes. No signup, no paywall. The site earns a small referral commission when you place an order through a link — this is disclosed on every page." },
     { q: "How often is it updated?", a: "New finds are added several times per week. The last full review of the list was on 21 September 2026. Dead or wrong links can be reported by email." },
     { q: "Are the products authentic?", a: "Most items listed are replica products. They are not produced or authorised by the original brand owners. Buying replicas may be illegal in your country — check before ordering. QC photos help you see what will ship before you commit." },

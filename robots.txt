@@ -4,9 +4,6 @@ Disallow: /scripts/
 
 Sitemap: https://kakobuyqcspreadsheet.com/sitemap.xml
 
-# LLM site index
-# https://kakobuyqcspreadsheet.com/llms.txt
-
 User-agent: Googlebot
 Allow: /
 
