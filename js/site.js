@@ -18,8 +18,12 @@ SK.root = (() => {
   }
   return src.replace(/js\/site\.js(\?.*)?$/, "");
 })();
+SK.imgCdn = "https://kakobuyqcsheets.com/";
 SK.asset = (path) => {
-  const clean = String(path || "").replace(/^\//, "");
+  const raw = String(path || "");
+  const m = raw.match(/img\/products\/[^?#]+/i);
+  if (m) return SK.imgCdn + m[0];
+  const clean = raw.replace(/^\//, "");
   const loc = location.pathname || "";
   if (loc.indexOf("/kakobuyqcspreadsheet") === 0) return "/kakobuyqcspreadsheet/" + clean;
   return SK.root + clean;

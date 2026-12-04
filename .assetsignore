@@ -7,3 +7,6 @@ wrangler.toml
 .gitignore
 .assetsignore
 scripts/
+
+img/products
+img/products/**
